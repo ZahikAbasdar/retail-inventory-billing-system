@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invoices - Retail Inventory & Billing System</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+{% include 'layout.html' %}
+
+<main class="content-container">
+    <h1 class="page-title">Invoices</h1>
+
+    <div class="invoices-table glassy">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th><th>Total ($)</th><th>Date</th><th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for invoice in invoices %}
+                <tr>
+                    <td>{{ invoice.id }}</td>
+                    <td>{{ invoice.total }}</td>
+                    <td>{{ invoice.date.strftime('%Y-%m-%d %H:%M') }}</td>
+                    <td><a href="/invoices/view/{{ invoice.id }}" class="btn-view">View</a></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</main>
+</body>
+</html>

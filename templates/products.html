@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products - Retail Inventory & Billing System</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+{% include 'layout.html' %}
+
+<main class="content-container">
+    <h1 class="page-title">Products</h1>
+
+    <form method="POST" class="product-form glassy">
+        <input type="text" name="name" placeholder="Product Name" required>
+        <input type="number" step="0.01" name="price" placeholder="Price" required>
+        <input type="number" name="quantity" placeholder="Quantity" required>
+        <button type="submit" class="btn">Add Product</button>
+    </form>
+
+    <div class="products-table glassy">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th><th>Name</th><th>Price</th><th>Quantity</th><th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for product in products %}
+                <tr>
+                    <td>{{ product.id }}</td>
+                    <td>{{ product.name }}</td>
+                    <td>${{ product.price }}</td>
+                    <td>{{ product.quantity }}</td>
+                    <td>
+                        <a href="/products/edit/{{ product.id }}" class="btn-edit">Edit</a>
+                        <a href="/products/delete/{{ product.id }}" class="btn-delete">Delete</a>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!-- dashboard.html -->
+{% extends "layout.html" %}
+{% block content %}
+<div class="main-content">
+    <h2>Dashboard</h2>
+
+    <!-- Dashboard Stats Cards -->
+    <div class="dashboard-container">
+        <!-- Card 1 -->
+        <div class="stat">
+            <i class="fas fa-users"></i>
+            <div class="counter" data-target="120">0</div>
+            <p>Total Users</p>
+            <div class="tooltip">Number of registered users</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="stat">
+            <i class="fas fa-box-open"></i>
+            <div class="counter" data-target="75">0</div>
+            <p>Products</p>
+            <div class="tooltip">Available products in store</div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="stat">
+            <i class="fas fa-file-invoice-dollar"></i>
+            <div class="counter" data-target="230">0</div>
+            <p>Invoices</p>
+            <div class="tooltip">Invoices generated</div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="stat">
+            <i class="fas fa-dollar-sign"></i>
+            <div class="counter" data-target="15000">0</div>
+            <p>Total Revenue</p>
+            <div class="tooltip">Revenue generated this month</div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="stat">
+            <i class="fas fa-truck"></i>
+            <div class="counter" data-target="12">0</div>
+            <p>Deliveries</p>
+            <div class="tooltip">Pending deliveries</div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="stat">
+            <i class="fas fa-star"></i>
+            <div class="counter" data-target="98">0</div>
+            <p>Feedback Score</p>
+            <div class="tooltip">Average customer rating</div>
+        </div>
+    </div>
+
+    <!-- Recent Table / Details -->
+    <div class="card">
+        <h3>Recent Invoices</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Invoice #</th>
+                    <th>Customer</th>
+                    <th>Date</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#1023</td>
+                    <td>John Doe</td>
+                    <td>05 Sep 2025</td>
+                    <td>$120</td>
+                </tr>
+                <tr>
+                    <td>#1022</td>
+                    <td>Jane Smith</td>
+                    <td>04 Sep 2025</td>
+                    <td>$340</td>
+                </tr>
+                <tr>
+                    <td>#1021</td>
+                    <td>Michael Lee</td>
+                    <td>03 Sep 2025</td>
+                    <td>$250</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

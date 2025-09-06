@@ -1,0 +1,326 @@
+/* ===================== Reset & Base Fonts ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    overflow-x: hidden;
+}
+
+/* ===================== Navbar Glassy + Animated ===================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    animation: fadeSlide 1s ease forwards;
+}
+.navbar .logo {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.8rem;
+    animation: logoGlow 2s infinite alternate;
+}
+.nav-links li {
+    display: inline-block;
+    margin-left: 2rem;
+    transition: 0.3s;
+}
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    color: #ffeb3b;
+    transform: scale(1.1) rotate(5deg);
+    text-shadow: 0 0 10px #ffeb3b;
+}
+
+/* Hamburger Menu for Mobile */
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* ===================== Footer Glassy + Animated ===================== */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    color: #fff;
+    font-size: 0.9rem;
+    animation: fadeIn 1s ease forwards;
+}
+footer a {
+    color: #ffeb3b;
+    text-decoration: none;
+    transition: 0.3s;
+}
+footer a:hover {
+    color: #fff;
+    text-shadow: 0 0 10px #ffeb3b;
+}
+
+/* ===================== Main Content & Card ===================== */
+.main-content {
+    flex: 1;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2rem;
+}
+.card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    padding: 2rem;
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 8px 32px 0 rgba(31,38,135,0.37);
+    color: #fff;
+    animation: fadeInUp 0.8s ease forwards;
+    transition: 0.3s;
+    position: relative;
+}
+.card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(255,235,59,0.5);
+}
+
+/* ===================== Input Fields Glassy + Focus Glow ===================== */
+.input-field {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 50px;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    outline: none;
+    transition: 0.3s, box-shadow 0.5s;
+}
+.input-field:focus {
+    background: rgba(255,255,255,0.4);
+    box-shadow: 0 0 10px #ffeb3b;
+}
+
+/* ===================== Buttons Glassy + Neon Glow ===================== */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    background: linear-gradient(135deg,#ffeb3b,#f57c00);
+    color: #000;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(255,235,59,0.5);
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* ===================== Remove animation on login/register buttons */
+.btn:hover {
+    transform: scale(1.05); /* subtle hover */
+    box-shadow: 0 0 20px #ffeb3b, 0 0 40px #ff5722;
+}
+
+/* ===================== Table ===================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    backdrop-filter: blur(5px);
+}
+th, td {
+    padding: 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    transition: 0.3s;
+}
+th {
+    background: rgba(255,255,255,0.1);
+}
+tr:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateX(5px) scale(1.01);
+    box-shadow: 0 0 15px rgba(255,235,59,0.5);
+}
+
+/* ===================== Animated Headings ===================== */
+h2 {
+    background: linear-gradient(45deg,#ffeb3b,#ff5722);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientText 3s infinite alternate;
+    letter-spacing: 1px;
+}
+h3 { 
+    animation: fadeIn 1s ease forwards;
+    color: #fff;
+}
+
+/* ===================== Dashboard Stats Cards (Professional) ===================== */
+.dashboard-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    padding: 1rem 0;
+}
+.stat {
+    background: rgba(255,255,255,0.1);
+    padding: 1.5rem;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    animation: fadeInUp 1s ease forwards;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+.stat:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 0 30px #ffeb3b;
+}
+.stat i {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #ffeb3b;
+    animation: iconPulse 2s infinite alternate;
+}
+
+/* ===================== Tooltips ===================== */
+.tooltip {
+    position: absolute;
+    background: rgba(0,0,0,0.8);
+    color: #fff;
+    padding: 0.3rem 0.6rem;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    pointer-events: none;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: 0.3s;
+    z-index: 1000;
+}
+.stat:hover .tooltip {
+    opacity: 1;
+    transform: translateY(-15px);
+}
+
+/* ===================== Confetti Placeholder ===================== */
+.confetti {
+    position: fixed;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+}
+
+/* ===================== Auth Panels ===================== */
+.auth-container {
+    display: flex;
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    position: relative;
+    min-height: 450px;
+    gap: 2rem;
+}
+.panel {
+    flex: 1;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    padding: 2rem;
+    position: relative;
+    transition: 0.6s;
+    overflow: hidden;
+}
+.panel.active {
+    flex: 2;
+}
+.panel-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    height: 100%;
+    animation: fadeInUp 0.8s ease forwards;
+}
+.panel h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.panel form {
+    width: 100%;
+}
+.panel form input {
+    margin-bottom: 1rem;
+}
+.panel form .btn {
+    width: 100%;
+}
+
+/* ===================== Toggle Panels (Login/Register) */
+.toggle-panel {
+    cursor: pointer;
+    color: #ffeb3b;
+    font-weight: 600;
+    transition: none;
+}
+.toggle-panel:hover {
+    text-shadow: none;
+    transform: none;
+}
+.toggle-panel::after {
+    content: ' ⬇ Click to switch';
+    font-size: 0.8rem;
+    display: block;
+    margin-top: 0.3rem;
+    color: #fff;
+    opacity: 0.7;
+}
+
+/* ===================== Animations ===================== */
+@keyframes fadeIn {0%{opacity:0;}100%{opacity:1;}}
+@keyframes fadeInUp {0%{opacity:0;transform:translateY(20px);}100%{opacity:1;transform:translateY(0);} }
+@keyframes gradientText {0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;} }
+@keyframes iconPulse {0%{transform:scale(1);color:#ffeb3b;}50%{transform:scale(1.2);color:#ff5722;}100%{transform:scale(1);color:#ffeb3b;} }
+@keyframes fadeSlide {0%{opacity:0;transform:translateY(-20px);}100%{opacity:1;transform:translateY(0);} }
+@keyframes logoGlow {0%{text-shadow:0 0 10px #ffeb3b;}50%{text-shadow:0 0 25px #ff5722;}100%{text-shadow:0 0 10px #ffeb3b;}}
+
+/* ===================== Responsive ===================== */
+@media screen and (max-width: 900px) {
+    .auth-container {
+        flex-direction: column;
+    }
+    .panel {
+        flex: 1 !important;
+    }
+    .hamburger {
+        display: block;
+    }
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+}

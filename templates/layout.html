@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retail Inventory & Billing System</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- JS -->
+<script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+
+<!-- Navbar Glassy + Animated -->
+<nav class="navbar glassy">
+    <div class="logo animated-gradient">Retail Inventory & Billing System</div>
+    <ul class="nav-links">
+        <li><a href="{{ url_for('dashboard') }}"><i class="fa fa-chart-line"></i> Dashboard</a></li>
+        <li><a href="{{ url_for('products') }}"><i class="fa fa-box"></i> Products</a></li>
+        <li><a href="{{ url_for('billing') }}"><i class="fa fa-receipt"></i> Billing</a></li>
+        <li><a href="{{ url_for('invoices') }}"><i class="fa fa-file-invoice"></i> Invoices</a></li>
+        <li><a href="{{ url_for('logout') }}"><i class="fa fa-sign-out-alt"></i> Logout</a></li>
+    </ul>
+    <div class="hamburger">
+        <i class="fa fa-bars"></i>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<main class="content-container">
+    {% block content %}{% endblock %}
+</main>
+
+<!-- Footer Glassy + Animated -->
+<footer class="glassy-footer">
+    <p>Developed by <strong>Retail Inventory & Billing System</strong> | 
+        <a href="https://github.com/zahikabasdar" target="_blank"><i class="fab fa-github"></i> GitHub</a> | 
+        <a href="https://linkedin.com/in/zahikabasdar" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    </p>
+</footer>
+
+<div class="confetti"></div>
+
+</body>
+</html>

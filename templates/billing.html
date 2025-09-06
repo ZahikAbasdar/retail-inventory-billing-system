@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Billing - Retail Inventory & Billing System</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+{% include 'layout.html' %}
+
+<main class="content-container">
+    <h1 class="page-title">Billing</h1>
+
+    <div class="billing-table glassy">
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th><th>Quantity</th><th>Price</th><th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in bill_items %}
+                <tr>
+                    <td>{{ item.product_name }}</td>
+                    <td>{{ item.quantity }}</td>
+                    <td>${{ item.price }}</td>
+                    <td>${{ item.total }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <h3 class="total-amount">Total: ${{ total_amount }}</h3>
+        <form method="POST">
+            <button type="submit" class="btn">Finalize Bill</button>
+        </form>
+    </div>
+</main>
+</body>
+</html>
